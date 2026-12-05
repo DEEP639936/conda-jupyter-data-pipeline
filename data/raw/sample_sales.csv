@@ -1,0 +1,7 @@
+order_id,product,quantity,unit_price
+1001, Notebook ,2,50
+1002,Pen,3,10
+1003,Pencil,,5
+1004,Marker,1,25
+1005,Folder,0,15
+1006,Stapler,2,40
