@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Conda & JupyterLab Setup — Reproducible Data Pipeline
 
@@ -190,3 +191,7 @@ By completing this task, you should be able to explain virtual environments, dep
 ## License
 
 MIT — see [LICENSE](LICENSE).
+=======
+# conda-jupyter-data-pipeline
+The main objective is to set up a professional Python development environment using Conda and JupyterLab.  In data science and AI/ML development, we frequently work with different Python libraries, such as NumPy, Pandas, Scikit-learn and Matplotlib.  Managing all these dependencies in one global Python environment can create conflicts.
+>>>>>>> 0f4dde630ae391b0a49f01fdb906453595747a08
